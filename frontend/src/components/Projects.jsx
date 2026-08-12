@@ -20,6 +20,13 @@ const projects = [
     tech: ["MongoDB", "Express", "React", "Node.js"],
     link: "https://github.com/adityakishorsingh1416/MERN-expenseTracker",
   },
+  {
+  title: "ShortURL",
+  description:
+    "A URL shortening service built with Node.js, Express, MongoDB, and EJS that generates short links and tracks URL visits.",
+  tech: ["Node.js", "Express", "MongoDB", "Mongoose", "EJS"],
+  link: "https://shorturl-5efg.onrender.com/",
+},
 ];
 
 export default function Projects() {
